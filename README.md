@@ -88,11 +88,13 @@ For the subsequent Android Programming project, the team reused the original des
 
 I communicated the original Figma design concepts and interface specifications to the team member responsible for Android UI implementation, while assisting with design reviews and implementation considerations.
 
-📱 **[View Complete Interactive Figma Design](https://www.figma.com/design/wJNc1m53s84f4AR43IcyaF/MEATING-Application-Project?t=SbxSSODQokVkWC14-1)**
+📱 **View the complete interactive Figma design:** [English version](https://www.figma.com/design/0XHdFwDKZfKhU0IwRswoDX/MEATING-Application-Project--English-) | [Original Traditional Chinese version](https://www.figma.com/design/wJNc1m53s84f4AR43IcyaF/MEATING-Application-Project)
+
+The design was originally created in Traditional Chinese for the Taiwanese market. I later produced an English version for international viewers.
 
 ### Selected Figma Design Screens
 
-The following screenshots showcase my original UI/UX design work created in Figma.
+The screenshots below show the original Traditional Chinese version. The English version is available via the link above.
 
 #### Home Screen & Product Catalogue
 
@@ -147,7 +149,7 @@ The following screenshots showcase my original UI/UX design work created in Figm
 
 ## Selected Implemented Android App Screens
 
-The Android application was implemented collaboratively by the project team based on the original Figma designs. The following screenshots demonstrate selected interfaces from the implemented application.
+The Android application was implemented collaboratively by the project team based on the original Figma designs. The following screenshots demonstrate selected interfaces from the implemented application. The Android application interface is in Traditional Chinese.
 
 #### Home Screen & Product Catalogue
 
@@ -195,6 +197,8 @@ The Android application was implemented collaboratively by the project team base
 - Enter recipient and delivery information.
 - Select from the payment options presented in the checkout interface.
 - Display order submission confirmation.
+- Pay using an in-app stored-value balance, with the remaining balance shown before and after purchase.
+- Show a notification when a purchase is completed.
 
 ### 3. Membership Management
 
@@ -208,11 +212,10 @@ The Android application was implemented collaboratively by the project team base
 - Display previous orders and their order numbers.
 - Review order amounts and order statuses.
 
-### 5. Inventory Management
+### 5. Inventory Management (Figma Design Only)
 
-- Provide an administrative inventory interface.
-- Display product stock quantities, names, and prices.
-- Present expiry-date and stock information for inventory management.
+- Designed an administrative inventory interface showing stock quantities, product names, prices and earliest expiry dates.
+- This feature was part of the original design and was not implemented in the Android application.
 
 ## Technologies Used
 
@@ -243,9 +246,10 @@ The application follows a standard Android project structure, with an Activity a
 | `RegisterActivity.java`      | Handles member registration.                                                                                 |
 | `DBHelper.java`              | Manages the local SQLite database and table creation.                                                        |
 | `ProductDialogFragment.java` | Displays product selection options and size-dependent pricing.                                               |
-| `LoginDialogFragment.java`   | Provides the member login dialog.                                                                            |
-| `LoginOutListener.java`      | Supports login and logout event handling.                                                                    |
+| `LogInDialogFragment.java`   | Provides the member login dialog.                                                                            |
+| `LogInOutListener.java`      | Supports login and logout event handling.                                                                    |
 | `ui/`                        | Contains UI-related packages and application fragments.                                                      |
+| `CustomeReceiver.java`       | Receives broadcast events used by the application.                                                           |
 
 ### Data Storage
 
